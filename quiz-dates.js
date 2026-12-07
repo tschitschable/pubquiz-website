@@ -283,7 +283,7 @@ window.PUB_QUIZ_DATES = [
   {
     date: "Mi, 2. Dez 2026",
     description: "Pub Quiz im Löscher",
-    soldOut: true,
+    isPast: true,
     image: "assets/loescher-quiz-dez-2026.jpg",
     detailsHtml: 'Pub Quiz im Restaurant Bar Löscher, 18:30 – 21:00'
       + '<ul class="date-info-list">'
@@ -295,9 +295,9 @@ window.PUB_QUIZ_DATES = [
       + '<li>Group size 2–6 people per team</li>'
       + '<li>Cost: CHF 5.— per person for the quiz</li>'
       + '</ul>',
-    link: "https://kurzlink.ch/loescherquiz_dez",
-    linkText: "Jetzt anmelden",
-    linkText_en: "Register now"
+    impressionsLink: "https://www.instagram.com/p/DgejMNjiHm4/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    impressionsText: "Impressionen",
+    impressionsText_en: "Impressions"
   },
   {
     date: "Mi, 20. Jan 2027",
